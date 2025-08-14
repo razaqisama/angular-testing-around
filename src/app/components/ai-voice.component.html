@@ -1,0 +1,48 @@
+<!-- <div style="display: flex; flex-direction: column; gap: 8px;">
+   <div>
+      <span>is connected: {{ isConnected() }} </span>
+      <button (click)="!isConnected() ? connectConversation() : disconnectConversation()">{{ isConnected() ? "disconnect" : "connect"}}</button>
+   </div>
+   <div>
+    <span>is recording: {{ isRecording }} </span>
+    <button (click)="!isRecording ? startRecording() : stopRecording()">{{ isRecording ? "stop" : "start"}}</button>
+ </div>
+</div> -->
+
+<!-- <div class="w-dvw h-dvh flex justify-center">
+  <div class="w-full max-w-[640px] border-x-2 border-black flex flex-col p-2 gap-4">
+    <div class="flex flex-col justify-between items-center">
+        <h1 class="text-xl font-bold">We Mind Practice EMDR Improvement Demo</h1>
+    </div>
+    <div class="flex-1 flex justify-center items-center">
+      <span class="self-center text-4xl">Status: {{ isRecording ? "Listening" : "Idle / Talking"}}</span>
+    </div> -->
+    <!-- <div class="flex-1 overflow-y-auto">
+      <div class="h-full flex flex-col justify-end gap-2">
+        @for (item of items(); track item.id) {
+          @if (!item.formatted.tool && item.role === "user") {
+            <div class="self-end max-w-[50%] rounded-xl bg-blue-200 px-4 py-2">
+              {{item.formatted.transcript ||
+                (item.formatted.audio?.length
+                  ? '(awaiting transcript)'
+                  : item.formatted.text ||
+                    '(item sent)')}}
+            </div>
+          }
+          @if (!item.formatted.tool && item.role === "assistant") {
+            <div class="self-start max-w-[50%] rounded-xl bg-blue-200 px-4 py-2">
+              {{item.formatted.transcript ||
+                item.formatted.text ||
+                '(truncated)'}}
+            </div>
+          }
+        }
+      </div>
+    </div> -->
+    <div class="flex flex-col justify-center items-center gap-2">
+      <button (click)="isRecording ? stopRecording() : startRecording()" class="w-14 h-14 border-2 border-black text-xs rounded-full bg-red-500 text-white flex justify-center items-center">
+        {{ isRecording ? "Stop" : "Record"}}
+      </button>
+    </div>
+  <!-- </div>
+</div>  -->
